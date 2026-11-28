@@ -10,5 +10,5 @@ Roles Done:-
 1)Maheev: Figma frames , Prototying , Wireframing
 2)Ishan: Figma frames , Html code , Wireframing'
 3)Prejith: Html code , Css , Bootstrap
-4)Parth: Figma frames , Prototying , Wireframing
-5)Trishi: Html code , Figma frames
+4)Parth: Figma frames ,  Wireframing
+5)Trishi: Html code , Bootstrap
