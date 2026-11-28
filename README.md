@@ -11,4 +11,4 @@ Roles Done:-
 2)Ishan: Figma frames , Html code , Wireframing'
 3)Prejith: Html code , Css , Bootstrap
 4)Parth: Figma frames ,  Wireframing
-5)Trishi: Html code , Bootstrap
+5)Trishi: Video Capturing and Editing
