@@ -12,3 +12,9 @@ Roles Done:-
 3)Prejith: Html code , Css , Bootstrap
 4)Parth: Figma frames ,  Wireframing
 5)Trishi: Video Capturing and Editing
+
+Credits:-
+Photos:- Google photos
+Voiceover:- Human(Trishi)
+Summary and gist of the countries:- Google
+
