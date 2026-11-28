@@ -4,9 +4,11 @@ Group no: 01
 2)Ishan Golatkar(Roll no: 60)
 3)Parth Jemti(Roll no: 59)
 4)Prejith Sivakumar(Roll no: 70)
+5)Trishi Majumdar(Roll no: 62)
 
 Roles Done:-
 1)Maheev: Figma frames , Prototying , Wireframing
 2)Ishan: Figma frames , Html code , Wireframing'
-3)Prejith: Html code , Css
+3)Prejith: Html code , Css , Bootstrap
 4)Parth: Figma frames , Prototying , Wireframing
+5)Trishi: Html code , Figma frames
